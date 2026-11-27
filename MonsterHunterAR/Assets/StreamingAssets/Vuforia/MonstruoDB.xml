@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="reybrujo1" size="0.200000 0.300188" />
+    <ImageTarget name="monstruo" size="0.200000 0.356627" />
+    <ImageTarget name="dragon" size="0.200000 0.112695" />
+  </Tracking>
+</QCARConfig>

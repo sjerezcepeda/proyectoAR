@@ -136,3 +136,17 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+MonsterHunterAR/Library/
+MonsterHunterAR/Temp/
+MonsterHunterAR/Obj/
+MonsterHunterAR/Build/
+MonsterHunterAR/Builds/
+MonsterHunterAR/Logs/
+MonsterHunterAR/UserSettings/
+*.csproj
+*.sln
+*.unitypackage
+VC_redist.x64.exe
+MonstruoDB.zip
+
+MonsterHunterAR/Packages/com.ptc.vuforia.engine-11.4.4.tgz
